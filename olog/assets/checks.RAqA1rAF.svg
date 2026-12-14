@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="688" height="192" viewBox="0 0 688 192" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" xml:space="preserve">
+<title>Checks for a91c and b72e before the last service test</title>
+<rect width="100%" height="100%" fill="#0b0e12"/>
+<g transform="translate(8 8)">
+</g>
+<g transform="translate(8 20)">
+<text x="8" y="0" textLength="72" lengthAdjust="spacingAndGlyphs" fill="#d7dde8" font-weight="bold">fix-issue</text>
+<text x="88" y="0" textLength="8" lengthAdjust="spacingAndGlyphs" fill="#7d8590">·</text>
+<text x="96" y="0" textLength="168" lengthAdjust="spacingAndGlyphs" fill="#d7dde8">&#160;#482&#160;·&#160;March&#160;report&#160;</text>
+<text x="264" y="0" textLength="8" lengthAdjust="spacingAndGlyphs" fill="#7d8590">·</text>
+<text x="280" y="0" textLength="248" lengthAdjust="spacingAndGlyphs" fill="#7d8590">fix-issue-20260402T034000Z-0482</text>
+<text x="536" y="0" textLength="8" lengthAdjust="spacingAndGlyphs" fill="#7d8590">·</text>
+<text x="544" y="0" textLength="128" lengthAdjust="spacingAndGlyphs" fill="#d7dde8">&#160;running&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+<text x="0" y="16" textLength="672" lengthAdjust="spacingAndGlyphs" fill="#d7dde8">&#160;&#160;Checks&#160;by&#160;commit&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+<text x="0" y="32" textLength="672" lengthAdjust="spacingAndGlyphs" fill="#7d8590">────────────────────────────────────────────────────────────────────────────────────</text>
+<text x="8" y="48" textLength="56" lengthAdjust="spacingAndGlyphs" fill="#d7dde8" font-weight="bold">pending</text>
+<text x="232" y="48" textLength="48" lengthAdjust="spacingAndGlyphs" fill="#d7dde8" font-weight="bold">passed</text>
+<text x="456" y="48" textLength="48" lengthAdjust="spacingAndGlyphs" fill="#d7dde8" font-weight="bold">failed</text>
+<text x="8" y="64" textLength="8" lengthAdjust="spacingAndGlyphs" fill="#d4b106">○</text>
+<text x="24" y="64" textLength="32" lengthAdjust="spacingAndGlyphs" fill="#d4b106">b72e</text>
+<text x="64" y="64" textLength="8" lengthAdjust="spacingAndGlyphs" fill="#d4b106">·</text>
+<text x="80" y="64" textLength="56" lengthAdjust="spacingAndGlyphs" fill="#d4b106">service</text>
+<text x="136" y="64" textLength="536" lengthAdjust="spacingAndGlyphs" fill="#d7dde8">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;✓&#160;a91c&#160;·&#160;regression&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+<text x="232" y="80" textLength="8" lengthAdjust="spacingAndGlyphs" fill="#3fb950">✓</text>
+<text x="248" y="80" textLength="32" lengthAdjust="spacingAndGlyphs" fill="#3fb950">a91c</text>
+<text x="288" y="80" textLength="8" lengthAdjust="spacingAndGlyphs" fill="#3fb950">·</text>
+<text x="304" y="80" textLength="56" lengthAdjust="spacingAndGlyphs" fill="#3fb950">service</text>
+<text x="232" y="96" textLength="8" lengthAdjust="spacingAndGlyphs" fill="#3fb950">✓</text>
+<text x="248" y="96" textLength="32" lengthAdjust="spacingAndGlyphs" fill="#3fb950">b72e</text>
+<text x="288" y="96" textLength="8" lengthAdjust="spacingAndGlyphs" fill="#3fb950">·</text>
+<text x="304" y="96" textLength="80" lengthAdjust="spacingAndGlyphs" fill="#3fb950">regression</text>
+<text x="0" y="128" textLength="672" lengthAdjust="spacingAndGlyphs" fill="#7d8590">────────────────────────────────────────────────────────────────────────────────────</text>
+<text x="8" y="160" textLength="64" lengthAdjust="spacingAndGlyphs" fill="#7d8590">Tab/⇧Tab</text>
+<text x="80" y="160" textLength="32" lengthAdjust="spacingAndGlyphs" fill="#7d8590">view</text>
+<text x="120" y="160" textLength="8" lengthAdjust="spacingAndGlyphs" fill="#7d8590">·</text>
+<text x="136" y="160" textLength="32" lengthAdjust="spacingAndGlyphs" fill="#7d8590">←↑↓→</text>
+<text x="176" y="160" textLength="32" lengthAdjust="spacingAndGlyphs" fill="#7d8590">move</text>
+<text x="216" y="160" textLength="8" lengthAdjust="spacingAndGlyphs" fill="#7d8590">·</text>
+<text x="232" y="160" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#7d8590">g/Esc</text>
+<text x="280" y="160" textLength="48" lengthAdjust="spacingAndGlyphs" fill="#7d8590">agents</text>
+<text x="336" y="160" textLength="8" lengthAdjust="spacingAndGlyphs" fill="#7d8590">·</text>
+<text x="352" y="160" textLength="8" lengthAdjust="spacingAndGlyphs" fill="#7d8590">?</text>
+<text x="368" y="160" textLength="64" lengthAdjust="spacingAndGlyphs" fill="#7d8590">operator</text>
+<text x="440" y="160" textLength="8" lengthAdjust="spacingAndGlyphs" fill="#7d8590">·</text>
+<text x="456" y="160" textLength="8" lengthAdjust="spacingAndGlyphs" fill="#7d8590">m</text>
+<text x="472" y="160" textLength="24" lengthAdjust="spacingAndGlyphs" fill="#7d8590">map</text>
+<text x="504" y="160" textLength="8" lengthAdjust="spacingAndGlyphs" fill="#7d8590">·</text>
+<text x="520" y="160" textLength="8" lengthAdjust="spacingAndGlyphs" fill="#7d8590">q</text>
+<text x="536" y="160" textLength="24" lengthAdjust="spacingAndGlyphs" fill="#7d8590">out</text>
+</g>
+</svg>

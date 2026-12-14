@@ -1,0 +1,39 @@
+# olog: Onboarding for coding agents
+
+Use this checklist when a teammate asks you to help set up an olog workflow. The example is `fix-issue` in `reports-api`. For another repository, use the names declared there. **Setup is not authorization to run the workflow.**
+
+If you're already running as the assigned investigator, skip the machine setup steps and follow the final section.
+
+## If you're helping in an existing checkout
+
+1. From the repository root, inspect `package.json` and run `olog workflows`. Look for `fix-issue: active local @acme/development (packages/development)`. If the source is missing, needs a build, or a different copy is active, report the mismatch. Don't create or install another package.
+2. If the local package says `registration required`, ask the person to register this checkout interactively. Don't use a start command as a probe. Continue only after `olog workflows` confirms the expected `active local` source.
+3. Inspect the local workflow by name with `olog describe fix-issue --no-config`. Check the issue parameter, scoped trace action, and credential need.
+4. Run `olog describe fix-issue` and compare it with the base definition. Inspect the tracked workspace config and its prompt file. Identify the role, added instructions, grants, automatic actions, and credential bindings. Flag unexpected access before suggesting a run.
+5. Check the `variables` section for `reports-investigator-model`. Check `olog secrets ls` for the **name** `reports-trace-reader`. Report only the required names and their status. A listed secret is not proof of working service access.
+6. Run `olog migrations plan @acme/development`. Report any pending changes for human review. Don't apply migrations, accept permissions, overwrite local settings, or start a run without explicit authorization.
+
+## If a value is missing
+
+Give the person only the relevant command to run in their own terminal. `sonnet` is an example model, not a required choice.
+
+```sh
+olog variable add reports-investigator-model sonnet
+olog secrets add --name reports-trace-reader
+```
+
+Never ask for the token in chat or put it in a command argument, config, log, or commit. Let the person enter it at the hidden prompt. Recheck the missing name after they confirm. An unbound credential needs a config change; adding another secret won't fix the mapping.
+
+## If you're asked to add a workflow
+
+Check for an existing registration and source first. Only scaffold into a new folder. For the reporting example, `olog package create packages/development --name @acme/development --workflow fix-issue` writes the registration. Keep the team's source in the package, personal lookups in the workspace config, and task instructions in the agent brief. Build with `olog package build @acme/development` and inspect the resulting diff. Don't commit, push, or publish as part of setup.
+
+## Report the handoff
+
+Return the workflow and package, the active source, missing names, pending migrations, and the next human decision. For example:
+
+> `fix-issue` resolves to the local `@acme/development` package. Model set. Missing secret: `reports-trace-reader`. No pending migrations. Enter the secret in your terminal. No run started.
+
+## If you're the investigator inside the run
+
+Follow the assigned issue, the workspace brief, and your granted tools. Use the scoped trace action, not a personal login. Ask through `needsYou` when the date rules conflict. Write the rule and its source to the investigation before submitting. If a required tool is unavailable, report the blocker rather than seeking broader access.

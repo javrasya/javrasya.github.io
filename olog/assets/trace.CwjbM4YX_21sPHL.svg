@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="160" viewBox="0 0 360 160" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" xml:space="preserve">
+<title>Trace action details for issue #482</title>
+<rect width="100%" height="100%" fill="#0b0e12"/>
+<g transform="translate(8 8)">
+</g>
+<g transform="translate(8 20)">
+<text x="0" y="0" textLength="72" lengthAdjust="spacingAndGlyphs" fill="#7d8590">ARGUMENTS</text>
+<text x="0" y="16" textLength="344" lengthAdjust="spacingAndGlyphs" fill="#d7dde8">&#160;&#160;{}&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+<text x="0" y="48" textLength="48" lengthAdjust="spacingAndGlyphs" fill="#7d8590">RESULT</text>
+<text x="0" y="64" textLength="344" lengthAdjust="spacingAndGlyphs" fill="#d7dde8">&#160;&#160;{&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+<text x="32" y="80" textLength="104" lengthAdjust="spacingAndGlyphs" fill="rgb(135,215,255)">"windowStart"</text>
+<text x="136" y="80" textLength="16" lengthAdjust="spacingAndGlyphs" fill="#d7dde8">:&#160;</text>
+<text x="152" y="80" textLength="152" lengthAdjust="spacingAndGlyphs" fill="rgb(215,215,135)">"2026-03-01T00:00Z"</text>
+<text x="304" y="80" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#d7dde8">,&#160;&#160;&#160;&#160;</text>
+<text x="32" y="96" textLength="88" lengthAdjust="spacingAndGlyphs" fill="rgb(135,215,255)">"windowEnd"</text>
+<text x="120" y="96" textLength="16" lengthAdjust="spacingAndGlyphs" fill="#d7dde8">:&#160;</text>
+<text x="136" y="96" textLength="152" lengthAdjust="spacingAndGlyphs" fill="rgb(215,215,135)">"2026-04-01T00:00Z"</text>
+<text x="288" y="96" textLength="56" lengthAdjust="spacingAndGlyphs" fill="#d7dde8">,&#160;&#160;&#160;&#160;&#160;&#160;</text>
+<text x="32" y="112" textLength="48" lengthAdjust="spacingAndGlyphs" fill="rgb(135,215,255)">"zone"</text>
+<text x="80" y="112" textLength="16" lengthAdjust="spacingAndGlyphs" fill="#d7dde8">:&#160;</text>
+<text x="96" y="112" textLength="144" lengthAdjust="spacingAndGlyphs" fill="rgb(215,215,135)">"America/New_York"</text>
+<text x="0" y="128" textLength="344" lengthAdjust="spacingAndGlyphs" fill="#d7dde8">&#160;&#160;}&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text>
+</g>
+</svg>
